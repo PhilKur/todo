@@ -1,0 +1,15 @@
+[project]
+name = "todo-backend"
+version = "0.1.0"
+description = "A backend for my todo list application."
+authors = [
+    {name = "PhilKur",email = "69278210+PhilKur@users.noreply.github.com"}
+]
+requires-python = ">=3.15"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
